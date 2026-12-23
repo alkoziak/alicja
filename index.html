@@ -785,17 +785,7 @@
       if (alicjaImg.src !== fallbackSvg) alicjaImg.src = fallbackSvg;
     });
 
-    // Podmiana zdjęcia lokalnie
-    const uploadBtn = document.getElementById('uploadBtn');
-    const photoInput = document.getElementById('photoInput');
-    uploadBtn.addEventListener('click', () => photoInput.click());
-    photoInput.addEventListener('change', (e) => {
-      const file = e.target.files?.[0];
-      if (!file) return;
-      const reader = new FileReader();
-      reader.onload = (ev) => { alicjaImg.src = ev.target.result; };
-      reader.readAsDataURL(file);
-    });
+    
 
     // =========================================================================
     // 2. LAMPKI CHOINKOWE U GÓRY
